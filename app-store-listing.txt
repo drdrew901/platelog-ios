@@ -1,36 +1,34 @@
-APP NAME: PlateLog: Snap & Diagnose
-SUBTITLE: Equipment, Home & Auto Parts
-KEYWORDS: nameplate,scanner,maintenance,repair,manual,wiring,diagram,appliance,hvac,obd,parts,diagnostic,log
-PROMOTIONAL TEXT: Snap any equipment nameplate, error code, or broken part to get instant diagnostic steps, wiring manuals, and direct replacement part links.
-PRIMARY CATEGORY: Utilities
-SECONDARY CATEGORY: Productivity
-AGE RATING: 4+
-PRIVACY POLICY URL: https://platelog.drewzz.com/privacy.html
-SUPPORT URL: https://platelog.drewzz.com
+﻿APP NAME (30 chars max)
+SnapFix AI
 
---- DESCRIPTION ---
-PlateLog turns your iPhone camera into an instant diagnostic assistant for industrial equipment, home appliances, HVAC units, vehicles, and consumer electronics.
+SUBTITLE (30 chars max)
+Scan Plates, Diagnose & Parts
 
-Snap a photo of a scratched nameplate, blinking error LED, VIN sticker, or failed component. PlateLog extracts the exact brand, model number, serial number, and ratings—then gives you a step-by-step troubleshooting checklist, repair-vs-replace verdict, service manuals, repair videos, and direct replacement part links in seconds.
+PROMOTIONAL TEXT (170 chars max)
+Snap any equipment nameplate, error code, or VIN tag. Get instant AI diagnostics, verified manuals, exact replacement parts, and a permanent vault log in seconds.
+
+DESCRIPTION
+SnapFix AI turns your iPhone camera into an instant diagnostic and parts-lookup assistant for homeowners, DIYers, and field technicians.
+
+Point your camera at any equipment nameplate, model/serial tag, blinking LED, error code, VIN plate, or broken part. SnapFix AI decodes the hardware, builds a structured triage plan, pulls verified reference sources and manuals, and finds matching replacement parts—all in one camera-first workflow.
 
 KEY FEATURES
-• Snap-to-Diagnose Camera: Photograph nameplates, model tags, fault codes, or broken parts across 5 dedicated modes (Industrial, Appliance, TV/Tech, Vehicle, and Home/HVAC).
-• [VERIFY] Safety Flags: Smudged or low-contrast characters are automatically highlighted so you never order the wrong part.
-• Practical Triage Plans: Get DIY difficulty, estimated repair time, typical part cost, required tools, and step-by-step checks before buying anything.
-• Manuals, Videos & Parts: Pull wiring diagrams, OEM support pages, recall/TSB checks, YouTube repair walkthroughs, and direct distributor links.
-• My Vault & Scan History: Keep a permanent record of your home appliances, vehicles, and site equipment with serial numbers and verified part links always on hand.
-• Instant Export & PDF Reports: Copy formatted work-order briefs to your clipboard or share clean, printable PDF diagnostic reports via the native iOS Share Sheet.
+• Instant Nameplate & Fault Scanning: Capture model/serial plates, error codes, VINs, or damaged components directly from your camera or photo library.
+• AI Diagnostics & Triage Plans: Get clear, actionable step-by-step troubleshooting tailored to the unit, mode, and symptoms you select.
+• Verified Sources & Parts Lookup: Jump straight to relevant documentation, manuals, and matching replacement parts without digging through forums.
+• Equipment Vault & History: Save every scan, diagnosis, and note to your vault for quick future reference and repeat maintenance.
+• One-Tap Share & Copy Brief: Copy a clean diagnostic summary to paste into work orders, parts requests, or messages.
 
-SAFETY & AFFILIATE DISCLOSURE
-PlateLog is a diagnostic and reference aid. Always disconnect power, follow Lockout/Tagout (LOTO) procedures, and verify ratings on physical hardware before servicing equipment. As an Amazon Associate and affiliate partner, PlateLog may earn from qualifying purchases made through outbound parts links at no extra cost to you.
+BUILT FOR REAL-WORLD REPAIRS
+Whether you're troubleshooting a home appliance, HVAC unit, vehicle, or commercial equipment, SnapFix AI cuts out the guesswork between spotting a fault and finding the right part.
 
---- APP REVIEW NOTES (REPLACE YOUR_PILOT_PIN) ---
-To test the live camera scanner, Vault, and History tabs, enter the Pilot Access PIN when prompted:
-Pilot PIN: YOUR_PILOT_PIN
+Note: SnapFix AI is a diagnostic reference aid—always follow proper safety and lockout/tagout (LOTO) procedures and verify specifications on physical hardware before servicing.
 
-Steps to verify:
-1. Enter the PIN above and tap Unlock.
-2. On the Scan tab, tap Library (or Take Photo), select any equipment label or appliance photo, and tap "Diagnose, Pull Manuals & Parts".
-3. Review the generated diagnostic plan, editable model fields, and parts links.
-4. Tap "Save to Vault" or "Share PDF" to verify native iOS Share Sheet export and cloud persistence.
-5. The Guides tab is publicly accessible without a PIN.
+KEYWORDS (100 chars max, comma-separated, no spaces)
+nameplate,scanner,diagnostics,repair,parts,hvac,appliance,vin,serial,error,code,maintenance,manual,ai
+
+SUPPORT URL
+https://platelog.drewzz.com
+
+PRIVACY POLICY URL
+https://platelog.drewzz.com/privacy
