@@ -1,37 +1,37 @@
-﻿{
-    "expo":  {
-                 "name":  "PlateLog",
-                 "slug":  "platelog",
-                 "version":  "1.0.0",
-                 "icon":  "./assets/icon.png",
-                 "orientation":  "portrait",
-                 "userInterfaceStyle":  "dark",
-                 "scheme":  "platelog",
-                 "backgroundColor":  "#0A0E14",
-                 "ios":  {
-                             "supportsTablet":  false,
-                             "bundleIdentifier":  "com.drewzz.platelog",
-                             "infoPlist":  {
-                                               "NSCameraUsageDescription":  "PlateLog uses your camera to photograph equipment nameplates, error codes, VIN stickers, and broken parts for diagnostics.",
-                                               "NSPhotoLibraryUsageDescription":  "PlateLog accesses your photo library so you can upload existing photos of nameplates or fault codes.",
-                                               "ITSAppUsesNonExemptEncryption":  false
-                                           }
-                         },
-                 "plugins":  [
-                                 [
-                                     "expo-image-picker",
-                                     {
-                                         "cameraPermission":  "PlateLog needs camera access to scan nameplates and fault codes.",
-                                         "photosPermission":  "PlateLog needs photo library access to upload nameplate photos."
-                                     }
-                                 ],
-                                 "expo-secure-store",
-                                 "expo-font"
-                             ],
-                 "extra":  {
-                               "eas":  {
-                                           "projectId":  "1fb41055-8514-4838-9df2-109557afd24c"
-                                       }
-                           }
-             }
+{
+  "expo": {
+    "name": "SnapFix AI",
+    "slug": "platelog",
+    "version": "1.0.0",
+    "icon": "./assets/icon.png",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "platelog",
+    "backgroundColor": "#0A0E14",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.drewzz.platelog",
+      "infoPlist": {
+        "NSCameraUsageDescription": "PlateLog uses your camera to photograph equipment nameplates, error codes, VIN stickers, and broken parts for diagnostics.",
+        "NSPhotoLibraryUsageDescription": "PlateLog accesses your photo library so you can upload existing photos of nameplates or fault codes.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "PlateLog needs camera access to scan nameplates and fault codes.",
+          "photosPermission": "PlateLog needs photo library access to upload nameplate photos."
+        }
+      ],
+      "expo-secure-store",
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1fb41055-8514-4838-9df2-109557afd24c"
+      }
+    }
+  }
 }

@@ -570,10 +570,10 @@ function PlateLogApp() {
       <View style={styles.header}>
         <View style={styles.brandRow}>
           <View style={styles.brandBadge}>
-            <Text style={styles.brandBadgeText}>PL</Text>
+            <Text style={styles.brandBadgeText}>SF</Text>
           </View>
           <View>
-            <Text style={styles.brandTitle}>PlateLog</Text>
+            <Text style={styles.brandTitle}>SnapFix AI</Text>
             <Text style={styles.brandSub}>AI Nameplate & Fault Triage</Text>
           </View>
         </View>
@@ -1006,8 +1006,8 @@ function PlateLogApp() {
             )}
 
             <Text style={styles.footer}>
-              PlateLog is a diagnostic reference aid — always follow LOTO and verify specs on physical hardware.{"\n"}
-              Disclosure: As an Amazon Associate and affiliate partner, PlateLog earns from qualifying purchases.
+              SnapFix AI is a diagnostic reference aid — always follow LOTO and verify specs on physical hardware.{"\n"}
+              Disclosure: As an Amazon Associate and affiliate partner, SnapFix AI earns from qualifying purchases.
             </Text>
           </ScrollView>
         )}
