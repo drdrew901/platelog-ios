@@ -1,5 +1,5 @@
 ﻿APP NAME (30 chars max)
-SnapFix AI
+SpecSnap AI
 
 SUBTITLE (30 chars max)
 Scan Plates, Diagnose & Parts
@@ -8,9 +8,9 @@ PROMOTIONAL TEXT (170 chars max)
 Snap any equipment nameplate, error code, or VIN tag. Get instant AI diagnostics, verified manuals, exact replacement parts, and a permanent vault log in seconds.
 
 DESCRIPTION
-SnapFix AI turns your iPhone camera into an instant diagnostic and parts-lookup assistant for homeowners, DIYers, and field technicians.
+SpecSnap AI turns your iPhone camera into an instant diagnostic and parts-lookup assistant for homeowners, DIYers, and field technicians.
 
-Point your camera at any equipment nameplate, model/serial tag, blinking LED, error code, VIN plate, or broken part. SnapFix AI decodes the hardware, builds a structured triage plan, pulls verified reference sources and manuals, and finds matching replacement parts—all in one camera-first workflow.
+Point your camera at any equipment nameplate, model/serial tag, blinking LED, error code, VIN plate, or broken part. SpecSnap AI decodes the hardware, builds a structured triage plan, pulls verified reference sources and manuals, and finds matching replacement parts—all in one camera-first workflow.
 
 KEY FEATURES
 • Instant Nameplate & Fault Scanning: Capture model/serial plates, error codes, VINs, or damaged components directly from your camera or photo library.
@@ -20,9 +20,9 @@ KEY FEATURES
 • One-Tap Share & Copy Brief: Copy a clean diagnostic summary to paste into work orders, parts requests, or messages.
 
 BUILT FOR REAL-WORLD REPAIRS
-Whether you're troubleshooting a home appliance, HVAC unit, vehicle, or commercial equipment, SnapFix AI cuts out the guesswork between spotting a fault and finding the right part.
+Whether you're troubleshooting a home appliance, HVAC unit, vehicle, or commercial equipment, SpecSnap AI cuts out the guesswork between spotting a fault and finding the right part.
 
-Note: SnapFix AI is a diagnostic reference aid—always follow proper safety and lockout/tagout (LOTO) procedures and verify specifications on physical hardware before servicing.
+Note: SpecSnap AI is a diagnostic reference aid—always follow proper safety and lockout/tagout (LOTO) procedures and verify specifications on physical hardware before servicing.
 
 KEYWORDS (100 chars max, comma-separated, no spaces)
 nameplate,scanner,diagnostics,repair,parts,hvac,appliance,vin,serial,error,code,maintenance,manual,ai
